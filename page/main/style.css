@@ -153,17 +153,17 @@ header img {
     margin: 0 auto;
 }
 
-/* Tablet: 4 cards per row */
+/* Tablet: 3 cards per row */
 @media (min-width: 600px) {
   .stats-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
 /* Laptop/Desktop: 6 cards per row */
 @media (min-width: 1024px) {
   .stats-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(6, 1fr);
   }
 }
 

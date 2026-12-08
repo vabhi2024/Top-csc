@@ -1,6 +1,6 @@
 function googleTranslateElementInit() {
     new google.translate.TranslateElement({
-        pageLanguage: 'hi',  
+        pageLanguage: 'hi',
         autoDisplay: false
     }, 'google_translate_element');
 }
@@ -12,6 +12,14 @@ function googleTranslateElementInit() {
 })();
 
 function changeLang(lang) {
+    // Agar user wapas Default (Hindi) select kare to translation cookie clear karke reload karein
+    if (lang === 'hi') {
+        document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+        document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=" + location.hostname;
+        location.reload();
+        return;
+    }
+
     let interval = setInterval(() => {
         let combo = document.querySelector(".goog-te-combo");
 
@@ -27,4 +35,15 @@ function changeLang(lang) {
 
 document.getElementById("langSelect").addEventListener("change", function () {
     changeLang(this.value);
+});
+
+// Page load hone par agar pehle se koi language selected hai to dropdown ko sync rakhein
+window.addEventListener("load", function () {
+    let match = document.cookie.match(/googtrans=\/hi\/([^;]+)/);
+    if (match && match[1]) {
+        let select = document.getElementById("langSelect");
+        if (select) {
+            select.value = match[1];
+        }
+    }
 });

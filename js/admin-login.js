@@ -21,7 +21,7 @@ window.onclick = function (event) {
     }
 };
 
-// Login UI update karne ka function
+// Login UI update
 function setLoggedInUI() {
     const logoImg = document.getElementById("headerLogoImg");
     const adminText = document.getElementById("adminHeaderText");
@@ -34,7 +34,7 @@ function setLoggedInUI() {
     if (logoutSec) logoutSec.style.display = "block";
 }
 
-// Logout UI update karne ka function
+// Logout UI update
 function setLoggedOutUI() {
     const logoImg = document.getElementById("headerLogoImg");
     const adminText = document.getElementById("adminHeaderText");
@@ -47,7 +47,7 @@ function setLoggedOutUI() {
     if (logoutSec) logoutSec.style.display = "none";
 }
 
-// Login check function (page load hote hi aur refresh par chalega)
+// Check session on load / refresh
 function checkAdminSession() {
     try {
         if (localStorage.getItem("isAdminLoggedIn") === "true") {
@@ -60,10 +60,7 @@ function checkAdminSession() {
     }
 }
 
-// Turant check karein
 checkAdminSession();
-
-// Aur safe side ke liye page load hone ke baad bhi check karein
 window.addEventListener("load", checkAdminSession);
 
 // Admin Login Function
@@ -72,7 +69,7 @@ function handleAdminLogin() {
     const pass = document.getElementById("adminPass").value.trim();
     const errorMsg = document.getElementById("loginError");
 
-    if (user === "7054033320" && pass === "Abhi#2027") {
+    if (user === "ADXMOW" && pass === "abhi123") {
         localStorage.setItem("isAdminLoggedIn", "true");
         if (errorMsg) errorMsg.style.display = "none";
         document.getElementById("adminUser").value = "";

@@ -69,7 +69,7 @@ function handleAdminLogin() {
     const pass = document.getElementById("adminPass").value.trim();
     const errorMsg = document.getElementById("loginError");
 
-    if (user === "ADXMOW" && pass === "abhi123") {
+    if (user === "7054033320" && pass === "Abhi#2027") {
         localStorage.setItem("isAdminLoggedIn", "true");
         if (errorMsg) errorMsg.style.display = "none";
         document.getElementById("adminUser").value = "";

@@ -65,7 +65,10 @@
  
     <!-- Header -->
     <header>
-     <a href="#"><img src="logo.jpg"></a>
+     <a href="#" id="brandLogo">
+    <img src="logo.jpg" id="headerLogoImg" alt="TOP CSC">
+    <span id="adminHeaderText" style="display: none;">Abhishek Kumar</span>
+</a>
         <nav>
 
           <!-- Custom Language Dropdown -->
@@ -94,20 +97,42 @@
 
   <!--------------- POP UP SIGN IN START ------------->
     <div id="loginModal" class="modal">
-        <div class="modal-content">
-            <span class="close">&times;</span>
-         <div style="margin-left:15px; margin-bottom:10px;">
-            <img src="img/admin.png" height="120px" width="120px">          
-         </div>
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <div style="margin-bottom:10px;">
+            <img src="img/admin.png" height="100px" width="100px" alt="Admin">
+        </div>
+
+        <!-- लॉगिन से पहले -->
+        <div id="loginSection">
             <h2>Admin Login</h2>
-         <p>Centralized CSC service platform offering secure Admin access and convenient Citizen login for managing and availing digital services online.</p>
-          <br>
-         <main>
-                <button type="submit"><a href="https://edistrictup.csccloud.in/">CSC Login</a></button>
-                <button type="submit"><a href="https://esathi.up.gov.in/citizenservices/login/login.aspx">Citizen Login</a></button>          
+            <p style="font-size: 13px; margin-bottom: 10px;">Centralized CSC service platform offering secure Admin access and convenient Citizen login.</p>
+            
+            <div class="admin-form">
+                <input type="text" id="adminUser" placeholder="Enter Username">
+                <input type="password" id="adminPass" placeholder="Enter Password">
+                <p id="loginError" style="color: red; font-size: 13px; display: none; margin-top: 5px;">Invalid Username or Password!</p>
+                <button type="button" onclick="handleAdminLogin()" style="background-color: green;">Admin Login</button>
+            </div>
+
+            <hr style="margin: 15px 0; border: 0.5px solid #ccc;">
+
+            <main>
+                <button type="button"><a href="https://edistrictup.csccloud.in/">CSC Login</a></button>
+                <button type="button"><a href="https://esathi.up.gov.in/citizenservices/login/login.aspx">Citizen Login</a></button>
             </main>
         </div>
+
+        <!-- Admin Logout System -->
+        <div id="logoutSection" style="display: none;">
+            <h2>Abhishek Kumar</h2>
+<h4>User ID : 7054033320 </h4>
+            <p style="margin: 10px 0; color: #007bff; font-weight: bold;">(Admin)</p>
+            <button type="button" onclick="handleAdminLogout()" style="background-color: red;">Log Out</button>
+        </div>
     </div>
+</div>
+
   <!--------------- POP UP SIGN IN END ------------->
   
     <!-- Full Screen Dropdown -->
@@ -371,6 +396,7 @@
   <script src="js/a-button.js"></script>
   <script src="js/scroll.js"></script>
   <script src="js/login.js"></script>
+  <script src="js/admin-login.js"></script>
   <script src="js/slider.js"></script>
   <script src="js/nav.js"></script>
   <script src="js/translate.js"></script>

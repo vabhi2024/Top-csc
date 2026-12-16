@@ -520,6 +520,15 @@ a {
     text-decoration: none;
 }
 
+/* Admin Login - Header */
+#adminHeaderText {
+    color: yellow;
+    font-weight: bold;
+    font-size: 16px;
+    text-transform: capitalize;
+    letter-spacing: 0.5px;
+}
+
 /* Admin Login - Inputs */
 .admin-form {
     display: flex;
@@ -552,7 +561,7 @@ a {
 }
 
 .password-wrapper input {
-    padding-right: 40px; /* Icon ke liye right me space */
+    padding-right: 40px;
 }
 
 .toggle-password {
@@ -571,5 +580,3 @@ a {
 .toggle-password:hover {
     color: darkblue;
 }
-
-

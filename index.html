@@ -6,7 +6,6 @@
 <title>TOP CSC || Home</title>
 
 <meta name="description" content="Welcome Back | Its TOP CSC Official Web Applications | Developed by AD-Tech Inc Lucknow | Thank You For Connecting...">
-
 <meta name="keywords" content="topcsc, topcsc.com, abhiunitech, topcsc official">
 <meta name="author" content="AD Tech Inc.">
 
@@ -23,12 +22,10 @@
 <!-- PWA Apps -->
 <link rel="manifest" href="manifest.json"/>
 <meta name="theme-color" content="#000"/>
- 
+
 <!-- CSS, Google fonts, fa fa icon -->  
- <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
- <link rel="manifest" href="/manifest.json">
- <link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 <!-- Google Search Console -->
@@ -36,9 +33,7 @@
 
 <!-- Google Adsense -->
 <meta name="google-adsense-account" content="ca-pub-4876441881374514">
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4876441881374514"
-     crossorigin="anonymous"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4876441881374514" crossorigin="anonymous"></script>
 
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-ML7SMV98"></script>
@@ -47,34 +42,31 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
-
-  </head>
+</head>
 <body>
 
- <!-- Preloader -->
+<!-- Preloader -->
 <div id="preloader">
- <img src="img/logo.svg" width="120px" height="120px">
-<h1 id="autoType"></h1><br>
+  <img src="img/logo.svg" width="120px" height="120px" alt="Logo">
+  <h1 id="autoType"></h1><br>
   <p>A Common Home Service Center (TOP CSC) is an authorized digital service point that provides citizens with easy access to various government and non-government service.</p>
- <br><br><br><br><h3 style="font-family:poppins">Welcome Back!</><br>
- <div class="pre-loading-img"><img src="img/loading.svg" height="auto" width="100px">
-  </div> <br>
- <div class="pre-bottom-img"><img src="footer.png" height="auto" width="180px">
-</div>
+  <br><br><br><br>
+  <h3 style="font-family:poppins">Welcome Back!</h3><br>
+  <div class="pre-loading-img"><img src="img/loading.svg" height="auto" width="100px" alt="Loading"></div><br>
+  <div class="pre-bottom-img"><img src="footer.png" height="auto" width="180px" alt="Footer Logo"></div>
 </div> 
- 
-    <!-- Header -->
-    <header>
-     <a href="#" id="brandLogo">
-    <img src="logo.jpg" id="headerLogoImg" alt="TOP CSC">
-    <span id="adminHeaderText" style="display: none;">Abhishek Kumar</span>
-</a>
-        <nav>
 
-          <!-- Custom Language Dropdown -->
-<div class="lang-box">
-    <i class="fa fa-language"></i>
-    <select id="langSelect" class="notranslate">
+<!-- Header -->
+<header>
+  <a href="#" id="brandLogo">
+    <img src="logo.jpg" id="headerLogoImg" alt="TOP CSC">
+    <span id="adminHeaderText" style="display: none;">Abhishek Kumar Admin</span>
+  </a>
+  <nav>
+    <!-- Custom Language Dropdown -->
+    <div class="lang-box">
+      <i class="fa fa-language"></i>
+      <select id="langSelect" class="notranslate">
         <option value="hi">Hindi</option>
         <option value="en">English</option>
         <option value="ta">Tamil</option>
@@ -84,292 +76,163 @@
         <option value="mr">Marathi</option>
         <option value="ur">Urdu</option>
         <option value="zh-CN">Chinese</option>
-    </select>
-</div>
-
-<!-- Hidden Google Translate Element (Script ke liye zaroori) -->
-<div id="google_translate_element" style="display: none;"></div>
-
-          <button class="btn" id="loginBtn"><i class="fas fa-user-circle"></i></button>
-          <button class="menu-btn" onclick="openMenu()"><i class="fa fa-bars"></i></button>
-        </nav>
-    </header>
-
-  <!--------------- POP UP SIGN IN START ------------->
-    <div id="loginModal" class="modal">
-    <div class="modal-content">
-        <span class="close">&times;</span>
-        <div style="margin-bottom:10px;">
-            <img src="img/admin.png" height="100px" width="100px" alt="Admin">
-        </div>
-
-        <!-- लॉगिन से पहले -->
-        <div id="loginSection">
-            <h2>Admin Login</h2>
-            <p style="font-size: 13px; margin-bottom: 10px;">Centralized CSC service platform offering secure Admin access and convenient Citizen login.</p>
-            
-            <div class="admin-form">
-                <input type="text" id="adminUser" placeholder="Enter Username">
-                <input type="password" id="adminPass" placeholder="Enter Password">
-                <p id="loginError" style="color: red; font-size: 13px; display: none; margin-top: 5px;">Invalid Username or Password!</p>
-                <button type="button" onclick="handleAdminLogin()" style="background-color: green;">Admin Login</button>
-            </div>
-
-            <hr style="margin: 15px 0; border: 0.5px solid #ccc;">
-
-            <main>
-                <button type="button"><a href="https://edistrictup.csccloud.in/">CSC Login</a></button>
-                <button type="button"><a href="https://esathi.up.gov.in/citizenservices/login/login.aspx">Citizen Login</a></button>
-            </main>
-        </div>
-
-        <!-- Admin Logout System -->
-        <div id="logoutSection" style="display: none;">
-            <h2>Abhishek Kumar</h2>
-<h4>User ID : 7054033320 </h4>
-            <p style="margin: 10px 0; color: #007bff; font-weight: bold;">(Admin)</p>
-            <button type="button" onclick="handleAdminLogout()" style="background-color: red;">Log Out</button>
-        </div>
-    </div>
-</div>
-
-  <!--------------- POP UP SIGN IN END ------------->
-  
-    <!-- Full Screen Dropdown -->
-    <div id="full-screen-menu" class="menu-overlay">
-        <button class="close-btn" onclick="closeMenu()">✖</button>
-        <div class="menu-content">
-            <a href="#">Home</a>
-            <a href="other/about.html">About us</a>
-            <a href="other/contact.html">Contact us</a>
-            <a href="other/explore.html">Explore more</a>            
-        </div>
+      </select>
     </div>
 
-  <br>
-  <br>
-  <br>   
-  
-    <!-- SLIDER -->
-      
-      <div class="carousel reveal">
-        <div class="carousel-container">
-            <div class="carousel-slide"><img src="img/01.jpg"></div>
-            <div class="carousel-slide"><img src="img/02.jpg"></div>
-            <div class="carousel-slide"><img src="img/03.jpg"></div>
-            <div class="carousel-slide"><img src="img/04.jpg"></div>
-            <div class="carousel-slide"><img src="img/05.jpg"></div>
-            <div class="carousel-slide"><img src="img/03.jpg"></div>           
-            </div>
+    <!-- Hidden Google Translate Element -->
+    <div id="google_translate_element" style="display: none;"></div>
+
+    <button class="btn" id="loginBtn"><i class="fas fa-user-circle"></i></button>
+    <button class="menu-btn" onclick="openMenu()"><i class="fa fa-bars"></i></button>
+  </nav>
+</header>
+
+<!--------------- POP UP SIGN IN START ------------->
+<div id="loginModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <div style="margin-bottom:10px;">
+      <img src="img/admin.png" height="100px" width="100px" alt="Admin">
     </div>
-  
-  <br>
-  
-    <!-- Marquee -->  
-  <div class="mrki reveal">
-<div class="mrk">ए. डी. टेक सॉफ्टवेयर सॉल्यूशंस द्वारा निर्मित टॉप सी. एस. सी. के आधिकारिक पोर्टल पर आपका स्वागत है। </div>
- </div> 
-  <br>
-  
-    <!-- Stats Grid -->
-    <section class="stats-grid">
-     
-     <a href="page/aadhaar.html"><div class="card reveal">
-    <p class="value">आधार कार्ड</p>         
-</div></a>
-     
-<a href="page/pan.html"><div class="card reveal">
-    <p class="value">पैन कार्ड</p>           
-</div></a>
-     
-<a href="page/voter.html"><div class="card reveal">
-    <p class="value">वोटर कार्ड</p>           
-</div></a>
- 
-<a href="page/ration.html"><div class="card reveal">
-    <p class="value">राशन कार्ड</p>           
-</div></a>
-     
-<a href="page/pmkisan.html"><div class="card reveal">
-    <p class="value">पीएम किसान</p>           
-</div></a>
-     
-<a href="page/pm.awas.html"><div class="card reveal">
-    <p class="value">पीएम आवास</p>           
-</div></a>
- 
-<a href="page/farmer.html"><div class="card reveal">
-    <p class="value">फॉर्मर रजिस्ट्री</p>           
-</div></a>
 
-<a href="http://soilhealth.dac.gov.in"><div class="card reveal">
-    <p class="value">मृदा स्वास्थ्य कार्ड</p>           
-</div></a>
-     
-<a href="http://upagriculture.com"><div class="card reveal">
-    <p class="value">एग्रीकल्चर कार्ड</p>           
-</div></a>
+    <!-- लॉगिन से पहले -->
+    <div id="loginSection">
+      <h2>Admin Login</h2>
+      <p style="font-size: 13px; margin-bottom: 10px;">Centralized CSC service platform offering secure Admin access and convenient Citizen login.</p>
 
-   <a href="https://krishikosh.egranth.ac.in/home"><div class="card reveal">
-    <p class="value">कृषि कोष</p>           
-</div></a>
+      <div class="admin-form">
+        <input type="text" id="adminUser" placeholder="Enter Username">
+        <input type="password" id="adminPass" placeholder="Enter Password">
+        <p id="loginError" style="color: red; font-size: 13px; display: none; margin-top: 5px;">Invalid Username or Password!</p>
+        <button type="button" onclick="handleAdminLogin()" style="background-color: green;">Admin Login</button>
+      </div>
 
-   <a href="https://agridarshan.up.gov.in"><div class="card reveal">
-    <p class="value">​कृषि सब्सिडी</p>           
-</div></a>
+      <hr style="margin: 15px 0; border: 0.5px solid #ccc;">
 
-<a href="https://maandhan.in/maandhan/login"><div class="card reveal">
-    <p class="value">मानधन योजना</p>           
-</div></a>
+      <main>
+        <button type="button"><a href="https://edistrictup.csccloud.in/">CSC Login</a></button>
+        <button type="button"><a href="https://esathi.up.gov.in/citizenservices/login/login.aspx">Citizen Login</a></button>
+      </main>
+    </div>
 
-<a href="https://cmkamal.up.gov.in/"><div class="card reveal">
-    <p class="value">कमल योजना</p>           
-</div></a>
- 
-     <a href="page/virdha.html"><div class="card reveal">
-    <p class="value">वृद्धा पेंशन </p>           
-</div></a>
-      
-<a href="page/bhulekh.html"><div class="card reveal">
-    <p class="value">भूलेख</p>           
-</div></a>
- 
- <a href="page/gharauni.html"> <div class="card reveal">
-    <p class="value">घरौनी</p>           
-</div></a>
-  
-  <a href="page/eSharam.html"><div class="card reveal">
-    <p class="value">ई-श्रम कार्ड</p>           
-</div></a>
-     
-   <a href="page/job.card.html"><div class="card reveal">
-    <p class="value">नरेगा/जॉबकार्ड</p>           
-</div></a>
-
-<a href="https://upbocw.in/index.aspx"><div class="card reveal">
-    <p class="value">श्रमिक कार्ड</p>           
-</div></a>
-     
-  <a href="https://cscsarkari.com/samagra-id-card/"><div class="card reveal">
-    <p class="value">समग्र कार्ड</p>           
-</div></a>
-     
-  <a href="https://cscsarkari.com/ayushman-card/"><div class="card reveal">
-    <p class="value">आयुष्मान कार्ड</p>           
-</div></a>
-     
-  <a href="https://cscsarkari.com/abha-card/"><div class="card reveal">
-    <p class="value">आभा कार्ड</p>           
-</div></a>
-
-   
-  <a href="https://www.pmuy.gov.in/ujjwala2.html"><div class="card reveal">
-    <p class="value">उज्ज्वला योजना</p>           
-</div></a>
-     
-  <a href="https://cscsarkari.com/shauchalay-yojana-12000/"><div class="card reveal">
-    <p class="value">शौचालय योजना</p>           
-</div></a>
-     
-  <a href="https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do"><div class="card reveal">
-    <p class="value">ड्राइविंग लाइसेंस</p>           
-</div></a>
-     
-   <a href="https://cscsarkari.com/janm-praman-patra-crs-online-apply-2026/"><div class="card reveal">
-    <p class="value">जन्म/मृत्यु प्रमाण</p>           
-   </div></a>
-     
-<a href="page/saadi.html"><div class="card reveal">
-    <p class="value">शादी अनुदान</p>           
-</div></a>
-     
-<a href="https://igrsup.gov.in/igrsup/userMarriageRegistration"><div class="card reveal">
-    <p class="value">विवाह प्रमाण पत्र</p>           
-</div></a>
-
-<a href="page/family-id.html"><div class="card reveal">
-    <p class="value">फैमिली आईडी</p>           
-</div></a>
- 
- <a href="https://cscsarkari.com/sim-check-online/"><div class="card reveal">
-<p class="value">सिम संबंधित</p>          
-</div></a>
-   
-   <a href="https://uppcl.org/uppcl/en"><div class="card reveal">
-<p class="value">विद्युत विभाग</p>          
-</div></a>
-   
-   <a href="https://pmsuryaghar.gov.in/"><div class="card reveal">
-<p class="value">सोलर सब्सिडी</p>          
-</div></a>
-   
-<a href="https://services.gst.gov.in/services/quicklinks/registration"><div class="card reveal">
-<p class="value">GST रजिस्ट्रेशन</p>          
-</div></a>
-
-<a href="https://sarkaricsc.com/msme-udyam-registration/"><div class="card reveal">
-<p class="value">उद्यम पंजीकरण</p>          
-</div></a>
-
-<a href="https://eproc.up.gov.in/paddy2324/Uparjan/FarmerRegLogin.aspx"><div class="card reveal">
-<p class="value">​MSP पंजीकरण</p>           
-</div></a>
-
-<a href="https://emandi.up.gov.in/"><div class="card reveal">
-<p class="value">मंडी लाइसेंस</p>          
-</div></a>
-
-
-<a href="page/tenders.html"><div class="card reveal">
-<p class="value">सरकारी टेंडर</p>          
-</div></a>
-
-    <a href="https://www.irctc.co.in/nget/train-search"><div class="card reveal">
-<p class="value">यात्रा टिकट</p>          
-</div></a>
-     
-     <a href="https://in.bookmyshow.com/explore/home/lucknow"><div class="card reveal">
-<p class="value">सिनेमा टिकट</p>          
-</div></a>     
-    
-<a href="https://www.passportindia.gov.in/psp"><div class="card reveal">
-<p class="value">पासपोर्ट</p>          
-</div></a>
-     
-<a href="https://www.indianvisaonline.gov.in/evisa/tvoa.html"><div class="card reveal">
-<p class="value">वीज़ा</p>          
-</div></a>
-     </section>
-  
- <br>
- 
- <!-- FOOTER --> 
- <div class="s-grid">
- <div class="cards reveal"><a href="https://www.digitalindia.gov.in/"><img src="https://cdn.digitalindiacorporation.in/wp-content/themes/di-child/assets/images/digital-india.svg.gzip" alt=""></a></div>
-<div class="cards reveal"><a href="https://www.digilocker.gov.in/"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmhfZz1AXqdET3Min6RoeWeCbI_Tbb9ZXi7Rt-UjT0Pg&s=10" alt=""></a></div>
-<div class="cards reveal"><a href="https://web.umang.gov.in/landing"><img src="https://media.umangapp.in/cdn/landing/theme/icons/logo.svg" alt=""></a></div>
-<div class="cards reveal"><a href="https://igod.gov.in/"><img src="https://igod.gov.in/assets/images/goi-banner5.gif" alt=""></a></div>
-<div class="cards reveal"><a href="https://mygov.in/"><img src="https://www.mygov.in/sites/all/themes/mygov/front_assets/images/logo.svg" alt=""></a></div>
-<div class="cards reveal"><a href="https://data.gov.in/"><img src="https://www.data.gov.in/_nuxt/img/logo.f9fcba1.svg" alt=""></a></div>
+    <!-- लॉगिन के बाद (Admin Logout System) -->
+    <div id="logoutSection" style="display: none;">
+      <h2>Abhishek Kumar</h2>
+      <h4>User ID : 7054033320</h4>
+      <p style="margin: 10px 0; color: #007bff; font-weight: bold;">(Admin)</p>
+      <button type="button" onclick="handleAdminLogout()" style="background-color: red;">Log Out</button>
+    </div>
+  </div>
 </div>
- 
-    <!-- Map and Social Icons (Right Side) -->
-    <div class="map reveal">
-      <iframe src="https://maps.google.com/maps?width=600&height=400&hl=en&q=Barabanki&t=k&z=15&ie=UTF8&iwloc=B&output=embed"><div class="embed-map-container"><iframe class="embed-map-frame" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://maps.google.com/maps?width=600&height=300&hl=en&q=Barabanki&t=k&z=12&ie=UTF8&iwloc=B&output=embed" allowfullscreen="" loading="lazy"></iframe>
-     </div>
-      <!-- Social Icons Below Map -->
-       <br>
-       
-       <div class="reveal" style="margin: 0 auto; text-align:center;">
-        <a href="http://adtech2021.netlify.app"><img src="footer.png" height="70px" width="auto"></a>
-       </div>
-       
-    <!-- Footer -->
-    <footer class="important-footer reveal">
+<!--------------- POP UP SIGN IN END ------------->
+
+<!-- Full Screen Dropdown -->
+<div id="full-screen-menu" class="menu-overlay">
+  <button class="close-btn" onclick="closeMenu()">✖</button>
+  <div class="menu-content">
+    <a href="#">Home</a>
+    <a href="other/about.html">About us</a>
+    <a href="other/contact.html">Contact us</a>
+    <a href="other/explore.html">Explore more</a>            
+  </div>
+</div>
+
+<br><br><br>   
+
+<!-- SLIDER -->
+<div class="carousel reveal">
+  <div class="carousel-container">
+    <div class="carousel-slide"><img src="img/01.jpg" alt="Slide 1"></div>
+    <div class="carousel-slide"><img src="img/02.jpg" alt="Slide 2"></div>
+    <div class="carousel-slide"><img src="img/03.jpg" alt="Slide 3"></div>
+    <div class="carousel-slide"><img src="img/04.jpg" alt="Slide 4"></div>
+    <div class="carousel-slide"><img src="img/05.jpg" alt="Slide 5"></div>
+    <div class="carousel-slide"><img src="img/03.jpg" alt="Slide 6"></div>           
+  </div>
+</div>
+
+<br>
+
+<!-- Marquee -->  
+<div class="mrki reveal">
+  <div class="mrk">ए. डी. टेक सॉफ्टवेयर सॉल्यूशंस द्वारा निर्मित टॉप सी. एस. सी. के आधिकारिक पोर्टल पर आपका स्वागत है।</div>
+</div> 
+<br>
+
+<!-- Stats Grid -->
+<section class="stats-grid">
+  <a href="page/aadhaar.html"><div class="card reveal"><p class="value">आधार कार्ड</p></div></a>
+  <a href="page/pan.html"><div class="card reveal"><p class="value">पैन कार्ड</p></div></a>
+  <a href="page/voter.html"><div class="card reveal"><p class="value">वोटर कार्ड</p></div></a>
+  <a href="page/ration.html"><div class="card reveal"><p class="value">राशन कार्ड</p></div></a>
+  <a href="page/pmkisan.html"><div class="card reveal"><p class="value">पीएम किसान</p></div></a>
+  <a href="page/pm.awas.html"><div class="card reveal"><p class="value">पीएम आवास</p></div></a>
+  <a href="page/farmer.html"><div class="card reveal"><p class="value">फॉर्मर रजिस्ट्री</p></div></a>
+  <a href="http://soilhealth.dac.gov.in"><div class="card reveal"><p class="value">मृदा स्वास्थ्य कार्ड</p></div></a>
+  <a href="http://upagriculture.com"><div class="card reveal"><p class="value">एग्रीकल्चर कार्ड</p></div></a>
+  <a href="https://krishikosh.egranth.ac.in/home"><div class="card reveal"><p class="value">कृषि कोष</p></div></a>
+  <a href="https://agridarshan.up.gov.in"><div class="card reveal"><p class="value">कृषि सब्सिडी</p></div></a>
+  <a href="https://maandhan.in/maandhan/login"><div class="card reveal"><p class="value">मानधन योजना</p></div></a>
+  <a href="https://cmkamal.up.gov.in/"><div class="card reveal"><p class="value">कमल योजना</p></div></a>
+  <a href="page/virdha.html"><div class="card reveal"><p class="value">वृद्धा पेंशन</p></div></a>
+  <a href="page/bhulekh.html"><div class="card reveal"><p class="value">भूलेख</p></div></a>
+  <a href="page/gharauni.html"><div class="card reveal"><p class="value">घरौनी</p></div></a>
+  <a href="page/eSharam.html"><div class="card reveal"><p class="value">ई-श्रम कार्ड</p></div></a>
+  <a href="page/job.card.html"><div class="card reveal"><p class="value">नरेगा/जॉबकार्ड</p></div></a>
+  <a href="https://upbocw.in/index.aspx"><div class="card reveal"><p class="value">श्रमिक कार्ड</p></div></a>
+  <a href="https://cscsarkari.com/samagra-id-card/"><div class="card reveal"><p class="value">समग्र कार्ड</p></div></a>
+  <a href="https://cscsarkari.com/ayushman-card/"><div class="card reveal"><p class="value">आयुष्मान कार्ड</p></div></a>
+  <a href="https://cscsarkari.com/abha-card/"><div class="card reveal"><p class="value">आभा कार्ड</p></div></a>
+  <a href="https://www.pmuy.gov.in/ujjwala2.html"><div class="card reveal"><p class="value">उज्ज्वला योजना</p></div></a>
+  <a href="https://cscsarkari.com/shauchalay-yojana-12000/"><div class="card reveal"><p class="value">शौचालय योजना</p></div></a>
+  <a href="https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do"><div class="card reveal"><p class="value">ड्राइविंग लाइसेंस</p></div></a>
+  <a href="https://cscsarkari.com/janm-praman-patra-crs-online-apply-2026/"><div class="card reveal"><p class="value">जन्म/मृत्यु प्रमाण</p></div></a>
+  <a href="page/saadi.html"><div class="card reveal"><p class="value">शादी अनुदान</p></div></a>
+  <a href="https://igrsup.gov.in/igrsup/userMarriageRegistration"><div class="card reveal"><p class="value">विवाह प्रमाण पत्र</p></div></a>
+  <a href="page/family-id.html"><div class="card reveal"><p class="value">फैमिली आईडी</p></div></a>
+  <a href="https://cscsarkari.com/sim-check-online/"><div class="card reveal"><p class="value">सिम संबंधित</p></div></a>
+  <a href="https://uppcl.org/uppcl/en"><div class="card reveal"><p class="value">विद्युत विभाग</p></div></a>
+  <a href="https://pmsuryaghar.gov.in/"><div class="card reveal"><p class="value">सोलर सब्सिडी</p></div></a>
+  <a href="https://services.gst.gov.in/services/quicklinks/registration"><div class="card reveal"><p class="value">GST रजिस्ट्रेशन</p></div></a>
+  <a href="https://sarkaricsc.com/msme-udyam-registration/"><div class="card reveal"><p class="value">उद्यम पंजीकरण</p></div></a>
+  <a href="https://eproc.up.gov.in/paddy2324/Uparjan/FarmerRegLogin.aspx"><div class="card reveal"><p class="value">MSP पंजीकरण</p></div></a>
+  <a href="https://emandi.up.gov.in/"><div class="card reveal"><p class="value">मंडी लाइसेंस</p></div></a>
+  <a href="page/tenders.html"><div class="card reveal"><p class="value">सरकारी टेंडर</p></div></a>
+  <a href="https://www.irctc.co.in/nget/train-search"><div class="card reveal"><p class="value">यात्रा टिकट</p></div></a>
+  <a href="https://in.bookmyshow.com/explore/home/lucknow"><div class="card reveal"><p class="value">सिनेमा टिकट</p></div></a>     
+  <a href="https://www.passportindia.gov.in/psp"><div class="card reveal"><p class="value">पासपोर्ट</p></div></a>
+  <a href="https://www.indianvisaonline.gov.in/evisa/tvoa.html"><div class="card reveal"><p class="value">वीज़ा</p></div></a>
+</section>
+
+<br>
+
+<!-- Government Links Grid --> 
+<div class="s-grid">
+  <div class="cards reveal"><a href="https://www.digitalindia.gov.in/"><img src="https://cdn.digitalindiacorporation.in/wp-content/themes/di-child/assets/images/digital-india.svg.gzip" alt="Digital India"></a></div>
+  <div class="cards reveal"><a href="https://www.digilocker.gov.in/"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmhfZz1AXqdET3Min6RoeWeCbI_Tbb9ZXi7Rt-UjT0Pg&s=10" alt="DigiLocker"></a></div>
+  <div class="cards reveal"><a href="https://web.umang.gov.in/landing"><img src="https://media.umangapp.in/cdn/landing/theme/icons/logo.svg" alt="UMANG"></a></div>
+  <div class="cards reveal"><a href="https://igod.gov.in/"><img src="https://igod.gov.in/assets/images/goi-banner5.gif" alt="IGOD"></a></div>
+  <div class="cards reveal"><a href="https://mygov.in/"><img src="https://www.mygov.in/sites/all/themes/mygov/front_assets/images/logo.svg" alt="MyGov"></a></div>
+  <div class="cards reveal"><a href="https://data.gov.in/"><img src="https://www.data.gov.in/_nuxt/img/logo.f9fcba1.svg" alt="Data Gov"></a></div>
+</div>
+
+<!-- Map -->
+<div class="map reveal">
+  <iframe src="https://maps.google.com/maps?width=600&height=400&hl=en&q=Barabanki&t=k&z=15&ie=UTF8&iwloc=B&output=embed" allowfullscreen="" loading="lazy"></iframe>
+</div>
+
+<br>
+
+<div class="reveal" style="margin: 0 auto; text-align:center;">
+  <a href="http://adtech2021.netlify.app"><img src="footer.png" height="70px" width="auto" alt="AD Tech"></a>
+</div>
+
+<!-- Footer -->
+<footer class="important-footer reveal">
   <div class="imp-links">
-   <a href="#">Home</a>
+    <a href="#">Home</a>
     <span>|</span>
-   <a href="other/about.html">About</a>
+    <a href="other/about.html">About</a>
     <span>|</span>
     <a href="other/term.html">Terms</a>
     <span>|</span>
@@ -377,28 +240,24 @@
     <span>|</span>
     <a href="other/FAQs.html">FAQs</a>
     <span>|</span>
-   <a href="other/contact.html">Contact</a>
+    <a href="other/contact.html">Contact</a>
   </div>
-     <br>
+  <br>
   <p class="imp-copy">
-   <span id="dateTime"></span> | IP Address : 
-   <span id="ipAddress" class="ip">faching...
-</span>
-   <br> © Developed by AD Tech Inc. Lucknow
+    <span id="dateTime"></span> | IP Address : 
+    <span id="ipAddress" class="ip">fetching...</span>
+    <br> © Developed by ADTech India
   </p>
 </footer>
-  
-<div id="google_translate_element" style="display:none;"></div>
 
-  <script src="js/preloader.js"></script>      
-  <script src="app.js"></script>
-  <script src="js/footer-time.js"></script>
-  <script src="js/a-button.js"></script>
-  <script src="js/scroll.js"></script>
-  <script src="js/login.js"></script>
-  <script src="js/admin-login.js"></script>
-  <script src="js/slider.js"></script>
-  <script src="js/nav.js"></script>
-  <script src="js/translate.js"></script>
+<script src="js/preloader.js"></script>      
+<script src="app.js"></script>
+<script src="js/footer-time.js"></script>
+<script src="js/a-button.js"></script>
+<script src="js/scroll.js"></script>
+<script src="js/admin-login.js"></script>
+<script src="js/slider.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/translate.js"></script>
 </body>
 </html>

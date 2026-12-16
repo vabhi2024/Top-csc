@@ -520,15 +520,6 @@ a {
     text-decoration: none;
 }
 
-/* Admin Login - Header */
-#adminHeaderText {
-    color: yellow;
-    font-weight: bold;
-    font-size: 16px;
-    text-transform: capitalize;
-    letter-spacing: 0.5px;
-}
-
 /* Admin Login - Inputs */
 .admin-form {
     display: flex;
@@ -547,9 +538,38 @@ a {
     outline: none;
     user-select: text;
     -webkit-user-select: text;
+    box-sizing: border-box;
 }
 
 .admin-form input:focus {
     border-color: darkblue;
 }
+
+/* Show/Hide Password Eye Styles */
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input {
+    padding-right: 40px; /* Icon ke liye right me space */
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #555;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+}
+
+.toggle-password:hover {
+    color: darkblue;
+}
+
 

@@ -476,9 +476,9 @@ body {
         /* Modal content box */
         .modal-content {
             background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJzGJxvYIE1bIvZ2P7Cm97iZAl-6Ttfwru39GPuC5HIw&s=10");
-            padding: 20px;
+            padding: 10px;
             border-radius: 10px;
-            width: 90%;
+            width: 100%;
             max-width: 320px;
             position: absolute;
             top: 50%;

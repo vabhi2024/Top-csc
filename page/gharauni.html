@@ -52,89 +52,464 @@
   <br>
   <br>   
   
-    <!-- SLIDER -->
-      
-      <div class="carousel reveal">
-        <div class="carousel-container">
-            <div class="carousel-slide"><img src="main/01.jpg"></div>
-            <div class="carousel-slide"><img src="main/02.jpg"></div>
-            <div class="carousel-slide"><img src="main/03.jpg"></div>
-            <div class="carousel-slide"><img src="main/04.jpg"></div>
-            <div class="carousel-slide"><img src="main/05.jpg"></div>
-            <div class="carousel-slide"><img src="main/03.jpg"></div>           
-            </div>
-    </div>
-  
-  <br>
-  
-    <!-- Marquee -->  
-  <marquee class="mrki reveal">आप सभी को AD-Tech Inc द्वारा निर्मित सरकारी साइट के वेबसाइट पोर्टल पर आपका स्वागत है । </marquee>
-  
-  <br>
-  
-    <!-- Stats Grid -->
-    <section class="stats-grid">
-     
-        <div class="card reveal">
-     <a href=""><p class="value">#</p></a>           
+<style>
+.container{
+ max-width:500px;margin:20px auto;
+ background:none;padding:20px;
+ border-radius:10px;
+ border:1px solid #ddd;
+}
+h2{text-align:center;color:#1746a2}
+label{
+ display:block;font-weight:bold;
+ margin:16px 0 7px;font-size:14px
+}
+select,input{
+ width:100%;padding:13px;
+ border:1px solid #cbd5e1;
+ border-radius:8px;font-size:15px;
+ background:white
+}
+select:disabled{background:#eee}
+.types{display:flex;gap:7px;margin-top:10px}
+.types button{
+ flex:1;padding:12px 4px;
+ border:1px solid #1746a2;
+ border-radius:8px;background:white;
+ color:#1746a2;cursor:pointer
+}
+.types button.active{
+ background:#1746a2;color:white
+}
+.main-btn{
+ width:100%;padding:14px;
+ border:0;border-radius:8px;
+ background:#1746a2;color:white;
+ font-size:16px;font-weight:bold;
+ margin-top:20px;cursor:pointer
+}
+.secondary{
+ display:block;text-align:center;
+ padding:13px;margin-top:12px;
+ background:#0f766e;color:white;
+ border-radius:8px;text-decoration:none
+}
+#status{
+ margin-top:15px;padding:12px;
+ border-radius:7px;display:none;
+ font-size:14px
+}
+.hidden{display:none}
+</style>
+
+<div class="container">
+<h2>🏠 UP घरौनी कार्ड सर्च</h2>
+
+<label>1. जिला चुनें</label>
+<select id="district">
+<option value="">जिला लोड हो रहा है...</option>
+</select>
+
+<label>2. तहसील चुनें</label>
+<select id="tehsil" disabled>
+<option value="">पहले जिला चुनें</option>
+</select>
+
+<label>3. गांव चुनें</label>
+<select id="village" disabled>
+<option value="">पहले तहसील चुनें</option>
+</select>
+
+<label>4. सर्च का प्रकार चुनें</label>
+
+<div class="types">
+<button class="active" data-type="name">नाम से</button>
+<button data-type="house">मकान नंबर</button>
+<button data-type="property">Property ID</button>
 </div>
-<div class="card reveal">
-    <a href=""><p class="value">#</p></a>           
+
+<div id="nameBox">
+<label>मकान मालिक का नाम</label>
+<input id="owner" placeholder="नाम लिखें">
 </div>
-<div class="card reveal">
-    <a href=""><p class="value">#</p></a>           
+
+<div id="houseBox" class="hidden">
+<label>मकान नंबर</label>
+<input id="house" placeholder="मकान नंबर लिखें">
 </div>
-<div class="card reveal">
-    <a href=""><p class="value">#</p></a>           
+
+<div id="propertyBox" class="hidden">
+<label>Property ID</label>
+<input id="property" placeholder="Property ID लिखें">
 </div>
-<div class="card reveal">
-    <a href=""><p class="value">#</p></a>           
+
+<button class="main-btn" id="search">
+🔍 घरौनी खोजें
+</button>
+
+<div id="status"></div>
+
 </div>
-     <div class="card reveal">
-    <a href=""><p class="value">#</p></a>           
-</div>
-    </section>
-  
- <br>
- 
- <!-- FOOTER --> 
- <div class="s-grid">
- <div class="cards reveal"><a href="https://www.digitalindia.gov.in/"><img src="https://cdn.digitalindiacorporation.in/wp-content/themes/di-child/assets/images/digital-india.svg.gzip" alt=""></a></div>
-<div class="cards reveal"><a href="https://www.digilocker.gov.in/"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmhfZz1AXqdET3Min6RoeWeCbI_Tbb9ZXi7Rt-UjT0Pg&s=10" alt=""></a></div>
-<div class="cards reveal"><a href="https://web.umang.gov.in/landing"><img src="https://media.umangapp.in/cdn/landing/theme/icons/logo.svg" alt=""></a></div>
-<div class="cards reveal"><a href="https://igod.gov.in/"><img src="https://igod.gov.in/assets/images/goi-banner5.gif" alt=""></a></div>
-<div class="cards reveal"><a href="https://mygov.in/"><img src="https://www.mygov.in/sites/all/themes/mygov/front_assets/images/logo.svg" alt=""></a></div>
-<div class="cards reveal"><a href="https://data.gov.in/"><img src="https://www.data.gov.in/_nuxt/img/logo.f9fcba1.svg" alt=""></a></div>
-</div>
- 
-    <!-- Map and Social Icons (Right Side) -->
-    <div class="map reveal">
-      <iframe src="https://maps.google.com/maps?width=600&height=400&hl=en&q=Barabanki&t=k&z=15&ie=UTF8&iwloc=B&output=embed"><div class="embed-map-container"><iframe class="embed-map-frame" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://maps.google.com/maps?width=600&height=300&hl=en&q=Barabanki&t=k&z=12&ie=UTF8&iwloc=B&output=embed" allowfullscreen="" loading="lazy"></iframe>
-     </div>
-      <!-- Social Icons Below Map -->
-       <br>
-       
-       <div class="reveal" style="margin: 0 auto; text-align:center;">
-       <img src="main/footer.png" height="70px" width="auto">
-       </div>
-       
-    <!-- Footer -->
-    <footer class="important-footer reveal">
-  <div class="imp-links">
-   <a href="#">Home</a>
-    <span>|</span>
-   <a href="#">About</a>
-    <span>|</span>
-    <a href="#">Terms</a>
-    <span>|</span>
-    <a href="#">Policy</a>
-    <span>|</span>
-    <a href="#">FAQs</a>
-    <span>|</span>
-   <a href="#">Contact</a>
-  </div>
+
+
+<script>
+// ==================================
+// FREE LGD API
+// ==================================
+
+const API = "https://api.dharun.dev/v1/lgd";
+
+const OFFICIAL_PORTAL =
+"https://svamitva.up.gov.in/public/dashboard.jsp";
+
+// Uttar Pradesh LGD State Code
+const UP_STATE_CODE = 9;
+
+const district = document.getElementById("district");
+const tehsil = document.getElementById("tehsil");
+const village = document.getElementById("village");
+const statusBox = document.getElementById("status");
+
+let searchType = "name";
+
+// ==================================
+// API REQUEST
+// ==================================
+
+async function getAPI(url){
+
+ const response = await fetch(url,{
+  method:"GET",
+  headers:{"Accept":"application/json"}
+ });
+
+ if(!response.ok){
+  throw new Error("API Error: "+response.status);
+ }
+
+ const result = await response.json();
+
+ return result.data ?? result;
+}
+
+// ==================================
+// STATUS
+// ==================================
+
+function message(text,error=false){
+
+ statusBox.style.display="block";
+ statusBox.style.background =
+ error ? "#fee2e2" : "#dcfce7";
+
+ statusBox.style.color =
+ error ? "#991b1b" : "#166534";
+
+ statusBox.textContent=text;
+}
+
+// ==================================
+// FLEXIBLE DATA NORMALIZER
+// ==================================
+
+function getList(data){
+
+ if(Array.isArray(data)) return data;
+
+ if(data && Array.isArray(data.results))
+  return data.results;
+
+ if(data && Array.isArray(data.items))
+  return data.items;
+
+ return [];
+}
+
+function getCode(item){
+
+ return item.lgd_code ??
+ item.code ??
+ item.district_code ??
+ item.subdistrict_code ??
+ item.village_code ??
+ item.id ?? "";
+
+}
+
+function getName(item){
+
+ return item.name ??
+ item.name_english ??
+ item.english_name ??
+ item.name_local ??
+ item.district_name ??
+ item.subdistrict_name ??
+ item.village_name ??
+ item.village_english_name ??
+ "";
+
+}
+
+// ==================================
+// DROPDOWN
+// ==================================
+
+function fillSelect(element,items,placeholder){
+
+ element.innerHTML="";
+
+ const first=document.createElement("option");
+ first.value="";
+ first.textContent=placeholder;
+ element.appendChild(first);
+
+ items.forEach(item=>{
+
+  const code=getCode(item);
+  const name=getName(item);
+
+  if(!code || !name) return;
+
+  const option=document.createElement("option");
+
+  option.value=code;
+  option.textContent=name;
+
+  element.appendChild(option);
+
+ });
+
+ element.disabled=false;
+}
+
+// ==================================
+// LOAD DISTRICTS
+// ==================================
+
+async function loadDistricts(){
+
+ try{
+
+  message("जिला लिस्ट लोड हो रही है...");
+
+  const data=await getAPI(
+   `${API}/districts?state=${UP_STATE_CODE}`
+  );
+
+  const districts=getList(data);
+
+  fillSelect(district,districts,"जिला चुनें");
+
+  if(district.options.length<=1){
+   throw new Error("जिला डेटा नहीं मिला।");
+  }
+
+  message("जिला लिस्ट सफलतापूर्वक लोड हो गई।");
+
+ }catch(error){
+
+  message("जिला API Error: "+error.message,true);
+
+  district.innerHTML=
+   '<option value="">जिला लोड नहीं हुआ</option>';
+
+ }
+
+}
+
+// ==================================
+// LOAD TEHSILS
+// ==================================
+
+district.addEventListener("change",async()=>{
+
+ tehsil.disabled=true;
+ village.disabled=true;
+
+ fillSelect(tehsil,[],"लोड हो रहा है...");
+ fillSelect(village,[],"पहले तहसील चुनें");
+
+ if(!district.value)return;
+
+ try{
+
+  const data=await getAPI(
+   `${API}/subdistricts?district=${encodeURIComponent(district.value)}`
+  );
+
+  fillSelect(tehsil,getList(data),"तहसील चुनें");
+
+  message("तहसील लिस्ट लोड हो गई।");
+
+ }catch(error){
+
+  message("तहसील API Error: "+error.message,true);
+
+ }
+
+});
+
+// ==================================
+// LOAD VILLAGES
+// ==================================
+
+tehsil.addEventListener("change",async()=>{
+
+ village.disabled=true;
+ fillSelect(village,[],"लोड हो रहा है...");
+
+ if(!tehsil.value)return;
+
+ try{
+
+  const data=await getAPI(
+   `${API}/villages?subdistrict=${encodeURIComponent(tehsil.value)}`
+  );
+
+  fillSelect(village,getList(data),"गांव चुनें");
+
+  message("गांव की लिस्ट लोड हो गई।");
+
+ }catch(error){
+
+  message("गांव API Error: "+error.message,true);
+
+ }
+
+});
+
+// ==================================
+// SEARCH TYPE
+// ==================================
+
+document.querySelectorAll(".types button")
+.forEach(button=>{
+
+ button.addEventListener("click",()=>{
+
+  document.querySelectorAll(".types button")
+  .forEach(b=>b.classList.remove("active"));
+
+  button.classList.add("active");
+
+  searchType=button.dataset.type;
+
+  document.getElementById("nameBox")
+  .classList.toggle("hidden",searchType!=="name");
+
+  document.getElementById("houseBox")
+  .classList.toggle("hidden",searchType!=="house");
+
+  document.getElementById("propertyBox")
+  .classList.toggle("hidden",searchType!=="property");
+
+ });
+
+});
+
+// ==================================
+// SEARCH
+// ==================================
+
+document.getElementById("search")
+.addEventListener("click",()=>{
+
+ if(!district.value || !tehsil.value || !village.value){
+
+  message("कृपया जिला, तहसील और गांव चुनें।",true);
+  return;
+
+ }
+
+ let value="";
+
+ if(searchType==="name")
+  value=document.getElementById("owner").value.trim();
+
+ if(searchType==="house")
+  value=document.getElementById("house").value.trim();
+
+ if(searchType==="property")
+  value=document.getElementById("property").value.trim();
+
+ if(!value){
+
+  message("सर्च जानकारी भरें।",true);
+  return;
+
+ }
+
+ // Save search information
+ const searchData={
+  district:district.options[district.selectedIndex].text,
+  districtCode:district.value,
+  tehsil:tehsil.options[tehsil.selectedIndex].text,
+  tehsilCode:tehsil.value,
+  village:village.options[village.selectedIndex].text,
+  villageCode:village.value,
+  type:searchType,
+  value:value
+ };
+
+ // The official dashboard has a Property ID filter.
+ // No public owner-name/house-number search API
+ // has been verified for UP SVAMITVA.
+
+ if(searchType==="property"){
+
+  message(
+   "Property ID तैयार है। अब सरकारी पोर्टल पर इसे दर्ज करके खोजें।"
+  );
+
+ }else{
+
+  message(
+   "स्थान चुना गया है। नाम/मकान नंबर की सरकारी पोर्टल पर उपलब्ध रिकॉर्ड जांचें।",
+   true
+  );
+
+ }
+
+ // Open official dashboard
+ const win=window.open(OFFICIAL_PORTAL,"_blank");
+
+ if(!win){
+
+  message(
+   "Popup blocked. नीचे दिए लिंक से सरकारी पोर्टल खोलें।",
+   true
+  );
+
+ }
+
+ // Display selected search details
+ const old=document.getElementById("officialLink");
+
+ if(old) old.remove();
+
+ const link=document.createElement("a");
+
+ link.id="officialLink";
+ link.className="secondary";
+ link.href=OFFICIAL_PORTAL;
+ link.target="_blank";
+ link.rel="noopener noreferrer";
+ link.textContent="सरकारी SVAMITVA सर्च खोलें";
+
+ statusBox.after(link);
+
+});
+
+
+// ==================================
+// START
+// ==================================
+
+loadDistricts();
+</script>
+
      <br>
-  <p class="imp-copy">© 2025 All Rights Reserved by AD-Tech Inc.</p>
+  <p class="imp-copy">© 2025 All Rights Reserved by ADTech India.</p>
 </footer>
        
   <script src="main/scroll.js"></script>

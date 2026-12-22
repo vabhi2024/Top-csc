@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>बैंक संबंधित पोर्टल (Bank Sambandhit)</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+    font-family: 'Poppins';
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLa7JlTNz_-pttRSJlVGTUwhJeWcdvUQC-h2AQVtSynR9AfjG678QIDeI&s=10');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #1e293b;
+    line-height: 1.5;
+    padding: 24px 16px;
+    }
+  
+    @font-face {
+    font-family: 'Poppins';
+    src: url('Poppins.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Mobile default: 1 column */
+    .card-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    /* Tablet: 2 columns */
+    @media (min-width: 640px) {
+      .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+    }
+
+    /* PC / Desktop: 3 columns */
+    @media (min-width: 1024px) {
+      .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+    }
+
+    .card {
+      background: darkslategray;
+      border: 1px solid #e2e8f0;
+      color: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+    }
+
+    .card-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .card-desc {
+      font-size: 0.92rem;
+      color: #ccc;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background-color: darkgreen;
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 5px;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: green;
+    }
+  </style>
+  
+</head>
+ <link rel="stylesheet" href="main/style.css">
+<body>
+  <div class="container">
+    <main class="card-grid" id="linkGrid">
+      <!-- Card 1: NPCI -->
+      <article class="card">
+        <div>
+           <h2 class="card-title">✧ NPCI</h2>
+          <p class="card-desc">NPCI और DBT आधार सीडिंग Active & Deactive स्थिति</p>
+        </div>
+        <div>
+          <a class="btn" href="https://www.npci.org.in/" target="_blank" rel="noopener noreferrer">Open website</a>
+        </div>
+      </article>
+
+      <!-- Card 2: PFMS DBT Status Tracker -->
+      <article class="card">
+        <div>
+      <h2 class="card-title">✧ PFMS </h2>
+          <p class="card-desc">PFMS भुगतान और वैलिडेशन स्थिति Tracker</p>
+        </div>
+        <div>
+          <a class="btn" href="https://pfms.gov.in/SitePages/DBT_StatusTracker.aspx" target="_blank" rel="noopener noreferrer">Open website</a>
+        </div>
+      </article>
+
+      <!-- Card 3: Aadhaar Seeding Status (Active / Deactivated) -->
+      <article class="card">
+        <div>
+          <h2 class="card-title">✧ Aadhaar Seeding Status</h2>
+          <p class="card-desc">आधार सीडिंग की DBT Active बैंक जांचें।</p>
+        </div>
+        <div>
+           <a class="btn" href="https://tathya.uidai.gov.in/access/login?role=resident" target="_blank" rel="noopener noreferrer">Open website</a>
+        </div>
+      </article>
+    </main>
+  </div>
+  
+    <!-- Footer -->
+        <div class="reveal" style="margin: 0 auto; text-align:center;">
+       <img src="main/footer.png" height="70px" width="auto">
+       </div>
+  
+    <footer class="important-footer reveal">
+  <div class="imp-links">
+   <a href="#">Home</a>
+    <span>|</span>
+   <a href="#">About</a>
+    <span>|</span>
+    <a href="#">Terms</a>
+    <span>|</span>
+    <a href="#">Policy</a>
+    <span>|</span>
+    <a href="#">FAQs</a>
+    <span>|</span>
+   <a href="#">Contact</a>
+  </div>
+     <br>
+  <p class="imp-copy">© 2025 All Rights Reserved by AD-Tech Inc.</p>
+</footer>
+</body>
+</html>
